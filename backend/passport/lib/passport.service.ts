@@ -18,7 +18,7 @@ export class PassportService {
 		this.SECRET_KEY = options.secretKey
 	}
 
-	public generate(secretKey: string, userId: string, ttl: number) {
+	public generate(userId: string, ttl: number) {
 		const issuedAt = this.now()
 		const expiresAt = issuedAt + ttl
 
@@ -32,7 +32,7 @@ export class PassportService {
 		return `${userPart}.${iatPart}.${expPart}.${mac}`
 	}
 
-	public verify(secretKey: string, token: string) {
+	public verify(token: string) {
 		const parts = token.split('.')
 
 		if (parts.length !== 4)
