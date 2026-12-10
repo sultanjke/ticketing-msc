@@ -1,6 +1,6 @@
 {
   "name": "@ticketing-msc/common",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Core shared components for ticket sales service with microservices ecosystem",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
